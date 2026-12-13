@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.5.0/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "2b6d7093ab3edd0ba87abc274908c49f4768377ebdb7d27867787932d1c64cfa",
-  "notes": "PDFade v0.5.0:\n\u2022 OS Keychain & Android Hardware Keystore OAuth sealing + Google Drive delete-to-trash sync\n\u2022 Native iOS/iPadOS iCloud Drive sync + Match-Current-Sheet, ISO A4\u2013A0 & US Arch C\u2013E blank sheets\n\u2022 Zero-bloat CJK/Arabic/RTL /FreeText, /Callout & Unicode custom Stamps + 65% smaller app download\n\u2022 Crisp bundled Inter & JetBrains Mono UI typography",
-  "published_at": "2026-12-13T04:38:18Z",
-  "signature_b64": "MEUCIFODzo17wyNOZK01sddzUd1Hi3oXXR5E3+IgZoC6V0FmAiEA1soaRdTKcBeHlVvaYo6G8Ku+uu9MIw1fA3oDGU+oR58="
+  "version": "0.5.1",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.5.1/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "3155b53f1e6dbf6b82203707d51a5b094b7c6fb829384ae112aa4e8e9f05dab7",
+  "notes": "PDFade by PlaceWright v0.5.1:\n\u2022 Nuanced 'PDFade by PlaceWright' brand lockup across App Store, Google Play, Library header, and desktop window\n\u2022 OS Keychain & Android Hardware Keystore OAuth sealing + Google Drive delete-to-trash sync\n\u2022 Native iOS/iPadOS iCloud Drive sync + Match-Current-Sheet, ISO A4\u2013A0 & US Arch C\u2013E blank sheets\n\u2022 Zero-bloat CJK/Arabic/RTL /FreeText, /Callout & Unicode custom Stamps",
+  "published_at": "2026-12-13T07:31:05Z",
+  "signature_b64": "MEYCIQCeHUpUMcB+yklL2HjZMrIg2QAqT5/S6oM+fpBJuCd6gQIhAKFiQVCgSnAexBoxkpbNIhJKCQ0S/xIvstmEI6l0deV8"
 }

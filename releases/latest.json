@@ -1,8 +1,8 @@
 {
-  "version": "0.5.1",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.5.1/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "3155b53f1e6dbf6b82203707d51a5b094b7c6fb829384ae112aa4e8e9f05dab7",
-  "notes": "PDFade by PlaceWright v0.5.1:\n\u2022 Nuanced 'PDFade by PlaceWright' brand lockup across App Store, Google Play, Library header, and desktop window\n\u2022 OS Keychain & Android Hardware Keystore OAuth sealing + Google Drive delete-to-trash sync\n\u2022 Native iOS/iPadOS iCloud Drive sync + Match-Current-Sheet, ISO A4\u2013A0 & US Arch C\u2013E blank sheets\n\u2022 Zero-bloat CJK/Arabic/RTL /FreeText, /Callout & Unicode custom Stamps",
-  "published_at": "2026-12-13T07:31:05Z",
-  "signature_b64": "MEYCIQCeHUpUMcB+yklL2HjZMrIg2QAqT5/S6oM+fpBJuCd6gQIhAKFiQVCgSnAexBoxkpbNIhJKCQ0S/xIvstmEI6l0deV8"
+  "version": "0.6.0",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.6.0/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "e2345402335792ad63d0c41284c77a19ddfc9341b3a60349597be266c8b6fa4e",
+  "notes": "PDFade by PlaceWright v0.6.0:\n\u2022 Native On-Device Handwriting OCR (Apple Vision on Mac/iPad/iPhone & Google ML Kit Digital Ink on Android \u2014 100% offline)\n\u2022 Auto-Searchable Handwritten Notes (background /Ink /Contents indexing) + 1-Tap Ink \u2192 Clean Text / Callout conversion\n\u2022 Refreshed Outfit diagonal-fade PDFade + PlaceWright Archivo Light-Split wordmark & tagline\n\u2022 Hardware-sealed OAuth Keychain/Keystore, iOS iCloud Drive sync & CJK/Arabic vector shaping",
+  "published_at": "2026-12-13T08:45:27Z",
+  "signature_b64": "MEYCIQCK4F0Rvi4w6ZS0zPSTwP6yyKKkJV2ExDaNIvB1Gj8wfgIhAIX8H2Dc6l8bc5RwNvWUNwHDqVBOdRpaNWVnYN0hIk2g"
 }

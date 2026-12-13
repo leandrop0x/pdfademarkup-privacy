@@ -1,8 +1,8 @@
 {
-  "version": "0.6.0",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.6.0/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "e2345402335792ad63d0c41284c77a19ddfc9341b3a60349597be266c8b6fa4e",
-  "notes": "PDFade by PlaceWright v0.6.0:\n\u2022 Native On-Device Handwriting OCR (Apple Vision on Mac/iPad/iPhone & Google ML Kit Digital Ink on Android \u2014 100% offline)\n\u2022 Auto-Searchable Handwritten Notes (background /Ink /Contents indexing) + 1-Tap Ink \u2192 Clean Text / Callout conversion\n\u2022 Refreshed Outfit diagonal-fade PDFade + PlaceWright Archivo Light-Split wordmark & tagline\n\u2022 Hardware-sealed OAuth Keychain/Keystore, iOS iCloud Drive sync & CJK/Arabic vector shaping",
-  "published_at": "2026-12-13T08:45:27Z",
-  "signature_b64": "MEYCIQCK4F0Rvi4w6ZS0zPSTwP6yyKKkJV2ExDaNIvB1Gj8wfgIhAIX8H2Dc6l8bc5RwNvWUNwHDqVBOdRpaNWVnYN0hIk2g"
+  "version": "0.6.1",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.6.1/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "d05cd5d6987c596603272c1f2172a02900878bc6ea6b48ca183e57377c64a8a5",
+  "notes": "PDFade by PlaceWright v0.6.1:\n\u2022 Required First-Run Personalization: Prompts for First & Last Name on first launch to personalize the app header & window title (`<FirstName>'s PDFade by PlaceWright`) and automatically attribute stamps & exported drawing sets\n\u2022 Native On-Device Handwriting OCR (Apple Vision on Mac/iPad/iPhone & Google ML Kit Digital Ink on Android \u2014 100% offline)\n\u2022 Auto-Searchable Handwritten Notes (background /Ink /Contents indexing) + 1-Tap Ink \u2192 Clean Text / Callout conversion\n\u2022 Refreshed Outfit diagonal-fade PDFade + PlaceWright Archivo Light-Split wordmark & hardware-sealed cloud sync",
+  "published_at": "2026-12-13T12:40:20Z",
+  "signature_b64": "MEUCIC7CZt+sdquoLi+LSSx4uAP4TKc40Rfwu5Z5QFrqvpIGAiEA0Yjb7BMec8Pt/PgRQH2FZHexo/Dkb0/tTYppCZ561CQ="
 }

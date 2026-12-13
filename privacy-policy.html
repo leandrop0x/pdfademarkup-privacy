@@ -13,7 +13,7 @@
 </head>
 <body>
   <h1>PDFade Privacy Policy</h1>
-  <div class="meta">Effective Date: December 10, 2026 &middot; Application: PDFade (<code>dev.leandrop0x.pdfademarkup</code>) &middot; Developer: PlaceWright / Consilio Ltd.</div>
+  <div class="meta">Effective Date: December 13, 2026 &middot; Application: PDFade (<code>dev.leandrop0x.pdfademarkup</code>) &middot; Developer: PlaceWright / Consilio Ltd.</div>
 
   <h2>1. Local-First Processing — Zero Developer Data Collection</h2>
   <p>PDFade processes all PDF viewing, per-sheet background fading, grayscale rendering, optical auto-scale calibration, vector redlines, and measurements <strong>100% locally on your device</strong>. PlaceWright / Consilio Ltd. does not operate telemetry servers and does not collect, transmit, store, or sell your personal data, document contents, analytics, or advertising identifiers.</p>
@@ -21,14 +21,14 @@
   <h2>2. Optional Google Drive Integration (Google API Services User Data Policy)</h2>
   <p>If you optionally choose to sign in with Google Drive inside PDFade:</p>
   <ul>
-    <li>PDFade requests only non-sensitive scopes (<code>openid</code>, <code>userinfo.email</code>, and <code>https://www.googleapis.com/auth/drive.file</code>).</li>
+    <li>PDFade requests only the single non-sensitive scope <code>https://www.googleapis.com/auth/drive.file</code>.</li>
     <li>With <code>drive.file</code>, PDFade can access <strong>only</strong> the dedicated <code>PDFade</code> folder and specific PDF files created or opened by you within PDFade — it cannot view or access unrelated files in your Google Drive.</li>
-    <li>Your OAuth tokens and PDF files are exchanged directly between your device and Google's HTTPS APIs (<code>googleapis.com</code>) and are stored solely on your local device. You can disconnect Google Drive at any time from within PDFade.</li>
+    <li>Your PDF files are exchanged directly between your device and Google's HTTPS APIs (<code>googleapis.com</code>), and your OAuth session tokens are sealed locally inside your device's operating-system credential vault (Apple Keychain on macOS/iOS; Android Hardware Keystore <code>AES-256-GCM</code> on Android). You can disconnect Google Drive at any time from within PDFade, which revokes and deletes the local credential entry.</li>
     <li>PDFade's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
   </ul>
 
   <h2>3. Local File &amp; iCloud Drive Access</h2>
-  <p>PDFade stores auto-saved drawings in your local device app storage (and optional user-selected sync folders) and only accesses external PDFs you explicitly open or share into the app.</p>
+  <p>PDFade stores auto-saved drawings in your local device app storage (and, if you enable it, your personal iCloud Drive container <code>iCloud.dev.leandrop0x.pdfademarkup</code> or a user-selected sync folder) and only accesses external PDFs you explicitly open or share into the app.</p>
 
   <h2>4. Third-Party Advertising &amp; Analytics</h2>
   <p>PDFade contains no third-party advertising SDKs, tracking pixels, or analytics beacons.</p>

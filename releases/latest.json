@@ -1,0 +1,8 @@
+{
+  "version": "0.5.0",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.5.0/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "2b6d7093ab3edd0ba87abc274908c49f4768377ebdb7d27867787932d1c64cfa",
+  "notes": "PDFade v0.5.0:\n\u2022 OS Keychain & Android Hardware Keystore OAuth sealing + Google Drive delete-to-trash sync\n\u2022 Native iOS/iPadOS iCloud Drive sync + Match-Current-Sheet, ISO A4\u2013A0 & US Arch C\u2013E blank sheets\n\u2022 Zero-bloat CJK/Arabic/RTL /FreeText, /Callout & Unicode custom Stamps + 65% smaller app download\n\u2022 Crisp bundled Inter & JetBrains Mono UI typography",
+  "published_at": "2026-12-13T04:38:18Z",
+  "signature_b64": "MEUCIFODzo17wyNOZK01sddzUd1Hi3oXXR5E3+IgZoC6V0FmAiEA1soaRdTKcBeHlVvaYo6G8Ku+uu9MIw1fA3oDGU+oR58="
+}

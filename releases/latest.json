@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.7.0/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "1f01dbfa23bc3f23f1bbed05eac389f3dcbf11179b4511d3b9f4b432f1e628a4",
-  "notes": "PDFade by PlaceWright v0.7.0:\n\u2022 Harmonized Wordmark Scale: Unified Outfit SemiBold/ExtraBold cap-height for '<FirstName>'s PDFade' with authentic PlaceWright Light-Split tucked cleanly beneath\n\u2022 Cleaner Opening Library: Moved Google Drive & iCloud Drive sync controls into Settings and integrated optional Cloud Sync directly into First-Run Onboarding\n\u2022 Multi-PDF Combine: Select multiple PDFs from any folder (or multi-select drawings inside Library) to reorder & composite into one lossless PDF set\n\u2022 Smoother Chat-App PDF Opening: Fixed iOS security-scoped URL handoff, atomic Android staging with multi-PDF share combining, and in-editor opening indicator",
-  "published_at": "2026-12-21T10:28:46Z",
-  "signature_b64": "MEUCIQCs9PxOrpMBXMC+t2EGNb7uEbjmuor8dU+x4/bBCTIJuwIgC30XUiH5bZLWvbiS3DAVj7GMxjgQ/epCFPes5eDgpIs="
+  "version": "0.7.1",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.7.1/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "59d87f06d0eea64a3c47d2314b2a0392c092c9a3405437a0ea87a41ecc4187f7",
+  "notes": "PDFade by PlaceWright v0.7.1:\n\u2022 Library List & Grid Views + Sorting: Toggle between Grid and List layouts and sort drawings by Date (Newest/Oldest) or Name (A-Z/Z-A)\n\u2022 Day Light Theme: Renamed light appearance mode to Day Light across Settings, Menus, and Command Palette\n\u2022 Zero-Bloat OS-Native OCR & IP Compliance: Replaced 11.7 MB embedded ONNX models with Apple Vision (macOS/iOS) and Google ML Kit Text Recognition (Android) for smaller binaries and clean commercial IP\n\u2022 Complete Open Source Licenses Viewer: Accessible directly from Settings and Library footer with full SIL OFL 1.1 font licenses and third-party notices",
+  "published_at": "2026-12-21T14:17:10Z",
+  "signature_b64": "MEQCIHcqUbe4+tBAea/RQ9qptj3FPt0uzyFXZ5fd0CRLe0bSAiAY98fLVS2R3b+hY27CNGPnOEAnn45yPGDZwcigPJfcnQ=="
 }

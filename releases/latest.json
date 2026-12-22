@@ -1,8 +1,8 @@
 {
-  "version": "0.7.1",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.7.1/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "59d87f06d0eea64a3c47d2314b2a0392c092c9a3405437a0ea87a41ecc4187f7",
-  "notes": "PDFade by PlaceWright v0.7.1:\n\u2022 Library List & Grid Views + Sorting: Toggle between Grid and List layouts and sort drawings by Date (Newest/Oldest) or Name (A-Z/Z-A)\n\u2022 Day Light Theme: Renamed light appearance mode to Day Light across Settings, Menus, and Command Palette\n\u2022 Zero-Bloat OS-Native OCR & IP Compliance: Replaced 11.7 MB embedded ONNX models with Apple Vision (macOS/iOS) and Google ML Kit Text Recognition (Android) for smaller binaries and clean commercial IP\n\u2022 Complete Open Source Licenses Viewer: Accessible directly from Settings and Library footer with full SIL OFL 1.1 font licenses and third-party notices",
-  "published_at": "2026-12-21T14:17:10Z",
-  "signature_b64": "MEQCIHcqUbe4+tBAea/RQ9qptj3FPt0uzyFXZ5fd0CRLe0bSAiAY98fLVS2R3b+hY27CNGPnOEAnn45yPGDZwcigPJfcnQ=="
+  "version": "0.8.0",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.8.0/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "6429de6297e7819894c5c11924c196788b5f2dd48124482b93fab1da6204995c",
+  "notes": "PDFade by PlaceWright v0.8.0:\n\u2022 Revision Overlay Diff (Rev 1 vs. Rev 2): Compare updated sheets in Blue vs. Red with Dim Unchanged mode, color swap, X/Y alignment nudge, delta metrics, and Diff PDF export\n\u2022 Markup Layers (Morpholio Trace Style): Organize markups into Architectural, Structural, MEP, Client Comments, or custom layers with live visibility eye toggle, layer lock, and persistent /PDFadeLayer tags\n\u2022 Flattened vs. Editable Share/Save Toggle: Choose Editable PDF (for consultants) or Flattened Client Copy (permanently locks visible markups & fades and strips hidden layers)\n\u2022 Sheet Index & Bookmarks Jump List: Searchable drawer combining embedded PDF bookmarks and auto-detected architectural sheet codes (A-101, S-201, M-104)\n\u2022 Saved Wet Signatures & Expanded Studio Stamps: Draw & save reusable vector wet signatures plus FOR COORDINATION ONLY, DISAPPROVED, REVISE & RESUBMIT, APPROVED AS NOTED, FOR CONSTRUCTION, and Custom Studio Stamps",
+  "published_at": "2026-12-22T09:02:39Z",
+  "signature_b64": "MEYCIQCsHgEaKakJ3oYTh/BqUvsPCBAVJ0kLgmqCfg7oPWoxrAIhAKGZwer61Q2XknoQAE4RLRBWKBk5uhs8sZxluLJd3Oz3"
 }

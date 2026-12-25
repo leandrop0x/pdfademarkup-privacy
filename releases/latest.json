@@ -1,8 +1,8 @@
 {
-  "version": "0.8.1",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.8.1/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "984a9f1d362b980be93c575213f896930d8caf3b23921b318242e0f8707d455e",
-  "notes": "v0.8.1: Added Revision Index (Sheet-by-Sheet Auto-Indexed Markup Register with Open/In Progress/Resolved tracking, CSV & multi-page PDF export, plus formal Rev 0/1/2 Drawing Issue Log with 1-tap Overlay Diff jump), refreshed Architectural Red checkmark+circle icon & matching PDFade wordmark, Option A Dark Slate & Day Light UI harmonization, and popover toolbar clearance polish.",
-  "published_at": "2026-12-22T14:12:40Z",
-  "signature_b64": "MEUCIEwpxPXWwXsf+jwt2emOgNQaDtMTQ3KvL6S25S9fsLH0AiEA10D52qkJJSrKq2Yq6bFpiQBt1ZvSvISRl45dfYc1G5E="
+  "version": "0.9.5",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.9.5/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "e79d844ce94fc3674073666b20bf8905b95dc65cc86a74f361671b2711d46876",
+  "notes": "PDFade v0.9.5: Canvas-first floating studio, Glyph-Only Petal Pen Menu, calibrated Set Square, switchable Protractor snap, scale Grid Underlay, traceable RevClouds, Linear/Perimeter/Angle/Radius/Diam dims, Quantity Count + On-Device AI Auto-Count, Takeoff CSV, Rev 1->2 Auto-Carryover, Hyperlinked Callouts & DXF/DWG CAD import.",
+  "published_at": "2026-12-25T04:10:26Z",
+  "signature_b64": "MEUCIEjtHTzY8u455jchSuJQg1giJqDIYbihuIa58HGA+3xEAiEAqMnZYrCJ4YO/VQSuwwPZpBXxpzNvu1fvogNNDoiHg6w="
 }

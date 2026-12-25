@@ -1,8 +1,8 @@
 {
-  "version": "0.9.5",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.9.5/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "e79d844ce94fc3674073666b20bf8905b95dc65cc86a74f361671b2711d46876",
-  "notes": "PDFade v0.9.5: Canvas-first floating studio, Glyph-Only Petal Pen Menu, calibrated Set Square, switchable Protractor snap, scale Grid Underlay, traceable RevClouds, Linear/Perimeter/Angle/Radius/Diam dims, Quantity Count + On-Device AI Auto-Count, Takeoff CSV, Rev 1->2 Auto-Carryover, Hyperlinked Callouts & DXF/DWG CAD import.",
-  "published_at": "2026-12-25T04:10:26Z",
-  "signature_b64": "MEUCIEjtHTzY8u455jchSuJQg1giJqDIYbihuIa58HGA+3xEAiEAqMnZYrCJ4YO/VQSuwwPZpBXxpzNvu1fvogNNDoiHg6w="
+  "version": "0.9.6",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.9.6/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "c628bbbba2b609a8c7c80783577ff9f59a5a65b66a74fe1249e0cd8a6a285d8e",
+  "notes": "v0.9.6: Pinned Site Photos with Directional Viewing Cones (drag to aim, 1-tap Open/Fixed/Verified status, auto-embedded in PDF with 2x2 photo appendix on Flattened export), PlaceWright PDF Interchange round-trip, scrollable full tool bar on phones, and improved mobile Local AI Auto-Count banner layout.",
+  "published_at": "2026-12-25T07:23:37Z",
+  "signature_b64": "MEQCIBmcUm9mJeNg/H9xa5ysrpnJrgSyFjQwDHkdnhnXrGI7AiBvITuG97gX0WS8C7xKk700tAopV+tFFVlZ5zuJJdwtUQ=="
 }

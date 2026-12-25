@@ -1,8 +1,8 @@
 {
-  "version": "0.9.6",
-  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.9.6/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "c628bbbba2b609a8c7c80783577ff9f59a5a65b66a74fe1249e0cd8a6a285d8e",
-  "notes": "v0.9.6: Pinned Site Photos with Directional Viewing Cones (drag to aim, 1-tap Open/Fixed/Verified status, auto-embedded in PDF with 2x2 photo appendix on Flattened export), PlaceWright PDF Interchange round-trip, scrollable full tool bar on phones, and improved mobile Local AI Auto-Count banner layout.",
-  "published_at": "2026-12-25T07:23:37Z",
-  "signature_b64": "MEQCIBmcUm9mJeNg/H9xa5ysrpnJrgSyFjQwDHkdnhnXrGI7AiBvITuG97gX0WS8C7xKk700tAopV+tFFVlZ5zuJJdwtUQ=="
+  "version": "0.9.7",
+  "download_url": "https://github.com/leandrop0x/pdfade/releases/download/v0.9.7/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "ac644c42c032e26dd2a929d6a8c7581dd3b6b86abadc58d86c393567727fe744",
+  "notes": "v0.9.7: Complete iOS, iPadOS & Android edge-to-edge safe-area layout fixes across all 14 UI surfaces (Dynamic Island, notch, iPad multitasking bar, Home Indicator, landscape cutouts, and Android WindowInsets) plus landscape top-bar and dock height polish.",
+  "published_at": "2026-12-25T12:39:26Z",
+  "signature_b64": "MEQCICd/GkdxJyDnvJA2BaiTJ7V7I1uQSX7j0YxRGL+TjqVEAiAv/AJnaK72ZPQFf4VI1NdVXWBJMyP+K4PmS8bfPhl/AA=="
 }

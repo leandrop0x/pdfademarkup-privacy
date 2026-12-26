@@ -2,7 +2,7 @@
   "version": "0.9.7",
   "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.7/PDFade_macOS_AppleSilicon.dmg",
   "sha256": "ac644c42c032e26dd2a929d6a8c7581dd3b6b86abadc58d86c393567727fe744",
-  "notes": "v0.9.7: Windows x64 desktop installer & portable edition, canvas-first floating studio HUD, DXF/DWG vector import, local AI symbol auto-count, site photo punch pins, and iOS/iPadOS/Android edge-to-edge safe-area polish.",
-  "published_at": "2026-12-26T00:41:40Z",
-  "signature_b64": "MEUCIHdJ+nW3kgVLsbTFzrVm7YjLp5QowxGadNbFqqdmbJZsAiEA/sIIzpRpeppeXGfiBJAiiHoETgALJauUYrMbSH3p0NU="
+  "notes": "v0.9.7: Windows x64 desktop NSIS installer & portable edition, canvas-first floating studio HUD, DXF/DWG vector import, local AI symbol auto-count, site photo punch pins, and iOS/iPadOS/Android edge-to-edge safe-area polish.",
+  "published_at": "2026-12-26T04:28:15Z",
+  "signature_b64": "MEUCIQDEeLB7n1ZJHPHXHTE+cvajK/makcORJuSSWit6IKTqfwIge9rZM20ptIkreDLjKCr0oLbDsHQMnTJ7bZIiPIEf0ME="
 }

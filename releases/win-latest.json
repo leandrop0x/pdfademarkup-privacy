@@ -1,8 +1,8 @@
 {
-  "version": "0.9.7",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.7/PDFade_Windows_x64-setup.exe",
-  "sha256": "38444cfdfd69d0339d7aa46ed07e13e050ebdaf303e8e0a48e7e0f19d7c84fff",
-  "notes": "v0.9.7: Windows x64 desktop NSIS installer & portable edition, canvas-first floating studio HUD, DXF/DWG vector import, local AI symbol auto-count, site photo punch pins, and iOS/iPadOS/Android edge-to-edge safe-area polish.",
-  "published_at": "2026-12-26T04:28:18Z",
-  "signature_b64": "MEYCIQDH5m8sctLnm5purS4j7FlPX3LvrmNW5B94YiBzvNmqYgIhAOoSv5x50p7Lr6W4qw0zingqQ2J1OHHgZM1+aW5xBNfH"
+  "version": "0.9.8",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.8/PDFade_Windows_x64-setup.exe",
+  "sha256": "595a4987696b6867da3290d2f2fdf12c05edd2a1cf1962f73031f6fd65ef9799",
+  "notes": "v0.9.8: Select tool now lets you Copy or Move selected markups to any other Layer or Sheet/Page (including 1-tap Copy/Move to a New Blank Sheet) with automatic scale adoption onto the receiving sheet, plus Windows x64 NSIS installer & portable edition.",
+  "published_at": "2026-12-26T09:46:10Z",
+  "signature_b64": "MEYCIQCS59vY/NbbLirG9j+LOeu/wyYjYf/y23argListGYxtwIhAOXxJGyvZrLqScRp5Qjqlk3F+YoyE0Nc0b+YigXp04EL"
 }

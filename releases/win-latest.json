@@ -1,0 +1,8 @@
+{
+  "version": "0.9.7",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.7/PDFade_Windows_x64-setup.exe",
+  "sha256": "38444cfdfd69d0339d7aa46ed07e13e050ebdaf303e8e0a48e7e0f19d7c84fff",
+  "notes": "v0.9.7: Windows x64 desktop NSIS installer & portable edition, canvas-first floating studio HUD, DXF/DWG vector import, local AI symbol auto-count, site photo punch pins, and iOS/iPadOS/Android edge-to-edge safe-area polish.",
+  "published_at": "2026-12-26T04:28:18Z",
+  "signature_b64": "MEYCIQDH5m8sctLnm5purS4j7FlPX3LvrmNW5B94YiBzvNmqYgIhAOoSv5x50p7Lr6W4qw0zingqQ2J1OHHgZM1+aW5xBNfH"
+}

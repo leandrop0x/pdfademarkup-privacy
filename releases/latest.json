@@ -2,7 +2,7 @@
   "version": "0.9.8",
   "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.8/PDFade_macOS_AppleSilicon.dmg",
   "sha256": "bc8ab4641846b1e5ee306ac88124963df771e8044e4df94623a8ba13e73e79b3",
-  "notes": "v0.9.8: Select tool now lets you Copy or Move selected markups to any other Layer or Sheet/Page (including 1-tap Copy/Move to a New Blank Sheet) with automatic scale adoption onto the receiving sheet, plus improved blank-sheet scale/pin index preservation.",
-  "published_at": "2026-12-26T05:44:14Z",
-  "signature_b64": "MEUCIE4jI1i0SaSB/wrlfc4C5kwH0LxGebepo7T0wg0lS+rNAiEA/3TBIlD8ybQG4WLZgMCNLOChD9hwBb9Ff27HEm7Ek2E="
+  "notes": "v0.9.8: Select tool now lets you Copy or Move selected markups to any other Layer or Sheet/Page (including 1-tap Copy/Move to a New Blank Sheet) with automatic scale adoption onto the receiving sheet, plus Windows x64 NSIS installer & portable edition.",
+  "published_at": "2026-12-26T09:46:08Z",
+  "signature_b64": "MEUCIDs0UnYf4yTvmiz+cl/N8crqlRhYMiYClnjV3fJKdLV6AiEA+7RRkA8jvZseWQrZM9uBXPsg6MAg+Ai8cRUAovWUikk="
 }

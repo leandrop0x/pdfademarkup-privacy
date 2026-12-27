@@ -1,8 +1,8 @@
 {
   "version": "0.9.9",
   "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.9/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "f05cd3ed593515afec8f7a5df9d1d262685594bba5b393dca4ced0f30dcfd234",
-  "notes": "Dynamic ISO 32000 PDF layer (OCG) discovery & live control (show/hide, per-layer fade, front-to-back stacking, inline rename, linked /OC export) plus bundled HABS architectural sample drawing sets.",
-  "published_at": "2026-12-27T04:08:53Z",
-  "signature_b64": "MEUCIEA5p+Kd4YZjDP6YjLJWQBF4Clgu7BB98Pl5gyB0iwjfAiEA8TdfN7Jt3GmfSZjme3cbjRNBiJIRK1xx0Q+RB0HrZm4="
+  "sha256": "03c32d3c834248b94e01d8095bb0f94f96a2cd54c18ed6932fdb110cb5137f56",
+  "notes": "v0.9.9 (macOS refresh): Unified Mac <-> iPad/iPhone iCloud Drive sync container, dynamic ISO 32000 PDF layer (OCG) control, and bundled HABS architectural sample drawing sets.",
+  "published_at": "2026-12-27T12:41:45Z",
+  "signature_b64": "MEQCIBMRcUvcbxIFWTocpUg41UE5CEdSsiv5CUnGYfWbuV7kAiBGPmsXQMAiYTCYeKzmi3RiFfg//QRBw50zg8vMGClNqg=="
 }

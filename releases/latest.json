@@ -1,8 +1,8 @@
 {
-  "version": "0.9.9",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.9/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "03c32d3c834248b94e01d8095bb0f94f96a2cd54c18ed6932fdb110cb5137f56",
-  "notes": "v0.9.9 (macOS refresh): Unified Mac <-> iPad/iPhone iCloud Drive sync container, dynamic ISO 32000 PDF layer (OCG) control, and bundled HABS architectural sample drawing sets.",
-  "published_at": "2026-12-27T12:41:45Z",
-  "signature_b64": "MEQCIBMRcUvcbxIFWTocpUg41UE5CEdSsiv5CUnGYfWbuV7kAiBGPmsXQMAiYTCYeKzmi3RiFfg//QRBw50zg8vMGClNqg=="
+  "version": "0.9.10",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.10/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "c6c00f94fd9688fc7fa47b2023e8b97e988517f4e826f4c03e84ddf0ad462bf7",
+  "notes": "Dual-Lane Zero-Friction OTA Updates (1-click macOS/Windows self-updater + signed 20s iOS/Android UI OTA with ABI lock & boot watchdog) and unified Mac <-> iPad/iPhone iCloud Drive sync.",
+  "published_at": "2026-12-27T14:19:00Z",
+  "signature_b64": "MEQCIAsa6A2f+vs8ZGqRwQ5McB9j+XKwVT/8jscnoQ/o7H0wAiAr0o3xNiJVhbeDgP5XmCrARIqoa0fUpxkjsnRkGP4SUg=="
 }

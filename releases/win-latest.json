@@ -1,8 +1,8 @@
 {
-  "version": "0.9.8",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.8/PDFade_Windows_x64-setup.exe",
-  "sha256": "595a4987696b6867da3290d2f2fdf12c05edd2a1cf1962f73031f6fd65ef9799",
-  "notes": "v0.9.8: Select tool now lets you Copy or Move selected markups to any other Layer or Sheet/Page (including 1-tap Copy/Move to a New Blank Sheet) with automatic scale adoption onto the receiving sheet, plus Windows x64 NSIS installer & portable edition.",
-  "published_at": "2026-12-26T09:46:10Z",
-  "signature_b64": "MEYCIQCS59vY/NbbLirG9j+LOeu/wyYjYf/y23argListGYxtwIhAOXxJGyvZrLqScRp5Qjqlk3F+YoyE0Nc0b+YigXp04EL"
+  "version": "0.9.9",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.9/PDFade_Windows_x64-setup.exe",
+  "sha256": "e2fed5cd79c562783a43a1644831378e0b82f3e0852c7fa26f3258fe44f90054",
+  "notes": "Dynamic ISO 32000 PDF layer (OCG) discovery & live control (show/hide, per-layer fade, front-to-back stacking, inline rename, linked /OC export) plus bundled HABS architectural sample drawing sets.",
+  "published_at": "2026-12-27T04:08:55Z",
+  "signature_b64": "MEQCIFX/huEUrOqLGMrXQre6sdmLIUuWtEpO+1EeUaivlbT0AiADk+BbtTSUi9fGe1skvlvNByqOydewtclrumlyXTrm2A=="
 }

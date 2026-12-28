@@ -5,35 +5,97 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PDFade by PlaceWright — Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 740px; margin: 48px auto; padding: 0 24px; line-height: 1.65; color: #1e293b; }
-    h1 { color: #0f172a; margin-bottom: 4px; }
-    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 28px; }
-    h2 { color: #0f172a; margin-top: 28px; font-size: 1.15rem; }
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+      line-height: 1.68;
+      color: #1e293b;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e2e8f0; background: #0f172a; }
+      h1, h2 { color: #f8fafc; }
+      .meta, footer { color: #94a3b8; }
+      nav a { color: #93c5fd; }
+      .callout { background: #1e293b; border-color: #334155; }
+      code { background: #1e293b; color: #f8fafc; }
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.92rem; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid #cbd5e1; }
+    nav a { color: #1d4ed8; text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    h1 { color: #0f172a; margin-bottom: 6px; font-size: 1.85rem; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { color: #0f172a; margin-top: 28px; margin-bottom: 8px; font-size: 1.15rem; }
+    code { background: #f1f5f9; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+    .callout { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; margin: 18px 0; }
+    a { color: #2563eb; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #cbd5e1; font-size: 0.85rem; color: #64748b; }
   </style>
 </head>
 <body>
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./privacy-policy.html">Privacy Policy</a>
+    <a href="./terms.html">Terms of Use</a>
+    <a href="./support.html">Support</a>
+    <a href="./delete-your-data.html">Delete Your Data</a>
+  </nav>
+
   <h1>PDFade <span style="font-weight: 500; font-size: 0.72em; color: #64748b;">by PlaceWright</span> — Privacy Policy</h1>
-  <div class="meta">Effective Date: December 13, 2026 &middot; Application: PDFade by PlaceWright (<code>dev.leandrop0x.pdfademarkup</code>) &middot; Developer: PlaceWright / Consilio Ltd.</div>
+  <div class="meta">Effective Date: December 28, 2026 &middot; Application: PDFade by PlaceWright (<code>dev.leandrop0x.pdfademarkup</code>) &middot; Made by LRP / Consilio</div>
 
-  <h2>1. Local-First Processing — Zero Developer Data Collection</h2>
-  <p>PDFade processes all PDF viewing, per-sheet background fading, grayscale rendering, optical auto-scale calibration, vector redlines, and measurements <strong>100% locally on your device</strong>. PlaceWright / Consilio Ltd. does not operate telemetry servers and does not collect, transmit, store, or sell your personal data, document contents, analytics, or advertising identifiers.</p>
+  <div class="callout">
+    PDFade by PlaceWright is a local-first PDF viewing, background-fading, and architectural markup workbench for architects, engineers, and site reviewers. It is built so that your work stays yours.
+  </div>
 
-  <h2>2. Optional Google Drive Integration (Google API Services User Data Policy)</h2>
-  <p>If you optionally choose to sign in with Google Drive inside PDFade:</p>
+  <h2>1. No Account, No Tracking, No Servers of Ours</h2>
+  <p>PDFade requires no account and has no sign-up. It contains no advertising SDKs, no tracking pixels, and no analytics beacons. We operate no developer servers for your files: nothing you open, draw, measure, or export in PDFade is sent to us, and we cannot see it.</p>
+
+  <h2>2. Your Work Lives on Your Device</h2>
+  <p>All PDF rendering, lossless per-sheet background fading (0%–95%) and grayscale blending, ISO 32000-1/2 layer editing, optical and vector auto-scale calibration, DXF/DWG-to-PDF conversion, linear/perimeter/area takeoffs, on-device AI Auto-Count symbol matching, revision overlay diffs, and embedded Site Photo Pins run <strong>100% locally on your device</strong>. Auto-saved drawings are kept inside your device's local PDFade Vault until you export or delete them.</p>
+
+  <h2>3. Sync Goes Only to Your Own Cloud, If You Turn It On</h2>
+  <p>Cloud sync is optional. If you choose to keep your own devices in step, you may connect either or both of your personal cloud accounts:</p>
   <ul>
-    <li>PDFade requests only the single non-sensitive scope <code>https://www.googleapis.com/auth/drive.file</code>.</li>
-    <li>With <code>drive.file</code>, PDFade can access <strong>only</strong> the dedicated <code>PDFade</code> folder and specific PDF files created or opened by you within PDFade — it cannot view or access unrelated files in your Google Drive.</li>
-    <li>Your PDF files are exchanged directly between your device and Google's HTTPS APIs (<code>googleapis.com</code>), and your OAuth session tokens are sealed locally inside your device's operating-system credential vault (Apple Keychain on macOS/iOS; Android Hardware Keystore <code>AES-256-GCM</code> on Android). You can disconnect Google Drive at any time from within PDFade, which revokes and deletes the local credential entry.</li>
-    <li>PDFade's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    <li><strong>Apple iCloud Drive:</strong> Syncs directly into your private iCloud container (<code>iCloud.dev.leandrop0x.pdfademarkup</code>) on macOS, iPadOS, and iOS. We have no access to your iCloud account.</li>
+    <li><strong>Google Drive (Google API Services User Data Policy):</strong>
+      <ul>
+        <li>PDFade requests only the single non-sensitive scope <code>https://www.googleapis.com/auth/drive.file</code> (plus basic profile email/name solely to display which Google account is connected).</li>
+        <li>With <code>drive.file</code>, PDFade can access <strong>only</strong> the dedicated <code>PDFade</code> folder and specific files created or opened by you within PDFade — it cannot view, list, or modify unrelated files in your Google Drive.</li>
+        <li>Your files are transferred directly between your device and Google's HTTPS APIs (<code>googleapis.com</code>), encrypted in transit. Your OAuth session tokens are sealed locally inside your operating system's hardware credential vault (Apple Keychain on macOS/iOS; Android Hardware Keystore <code>AES-256-GCM</code> on Android).</li>
+        <li>Disconnecting Google Drive inside Settings revokes and deletes the local credential entry immediately.</li>
+        <li>PDFade's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+      </ul>
+    </li>
+    <li><strong>User-Selected Folder (Desktop):</strong> On macOS and Windows, you may optionally point PDFade to a local sync folder (such as Dropbox or OneDrive) that you choose explicitly.</li>
   </ul>
 
-  <h2>3. Local File &amp; iCloud Drive Access</h2>
-  <p>PDFade stores auto-saved drawings in your local device app storage (and, if you enable it, your personal iCloud Drive container <code>iCloud.dev.leandrop0x.pdfademarkup</code> or a user-selected sync folder) and only accesses external PDFs you explicitly open or share into the app.</p>
+  <h2>4. Camera &amp; Photo Library</h2>
+  <p>PDFade accesses your camera or photo library only when you explicitly capture or attach a photo to a Site Photo Pin inside a drawing. Attached photos are embedded locally inside your PDF and stay on your device (and in your own cloud if sync is turned on). PDFade does not scan your photo library in the background.</p>
 
-  <h2>4. Third-Party Advertising &amp; Analytics</h2>
-  <p>PDFade contains no third-party advertising SDKs, tracking pixels, or analytics beacons.</p>
+  <h2>5. Purchases &amp; Licences (Store-Verified, Zero Server)</h2>
+  <p>Subscriptions and permanent version 1.xx licences are billed and processed exclusively by Apple (App Store / Mac App Store via StoreKit 2) or Google (Google Play Billing). We never receive, process, or store your credit card or payment details. Your store-signed proof of purchase is stored locally on your device — and, if you turn on iCloud Drive or Google Drive sync, mirrored inside your own cloud storage so a single purchase can unlock your other devices without any developer server.</p>
 
-  <h2>5. Contact</h2>
-  <p>Questions regarding this Privacy Policy can be sent to <a href="mailto:bydesign@consilio.ltd">bydesign@consilio.ltd</a>.</p>
+  <h2>6. Update Checks</h2>
+  <p>Direct-download desktop installations (macOS DMG and Windows installer) and optional WebView interface update checks query a static, cryptographically signed manifest hosted on GitHub Pages (<code>leandrop0x.github.io/pdfademarkup-privacy/releases/</code>). Those requests contain no account, personal identifier, or document content — only standard network request headers needed to fetch a static file. Google Play builds update exclusively through Google Play, and App Store builds never download executable native code outside the App Store.</p>
+
+  <h2>7. Deleting Your Data</h2>
+  <p>Because we run no servers and hold no copy of your data, deletion is completely under your control. You can delete individual drawings inside PDFade, uninstall the app to clear local storage immediately, and remove synced files from your own iCloud Drive or Google Drive at any time. Step-by-step instructions are available on our <a href="./delete-your-data.html">Delete Your Data</a> page.</p>
+
+  <h2>8. Children</h2>
+  <p>PDFade by PlaceWright is a professional architectural and engineering tool for people 18 and over and is not directed at children.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>If we change this Privacy Policy, we will update this page and its effective date before the change takes effect in the app.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about this Privacy Policy can be sent to <a href="mailto:bydesign@consilio.ltd">bydesign@consilio.ltd</a>.</p>
+
+  <footer>
+    &copy; 2026 Leandro Nicholas Poco. PLACEWRIGHT is a registered trademark of Leandro Nicholas Poco in the Philippines.
+  </footer>
 </body>
 </html>

@@ -1,8 +1,8 @@
 {
-  "version": "0.9.9",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.9/PDFade_Windows_x64-setup.exe",
-  "sha256": "e2fed5cd79c562783a43a1644831378e0b82f3e0852c7fa26f3258fe44f90054",
-  "notes": "Dynamic ISO 32000 PDF layer (OCG) discovery & live control (show/hide, per-layer fade, front-to-back stacking, inline rename, linked /OC export) plus bundled HABS architectural sample drawing sets.",
-  "published_at": "2026-12-27T04:08:55Z",
-  "signature_b64": "MEQCIFX/huEUrOqLGMrXQre6sdmLIUuWtEpO+1EeUaivlbT0AiADk+BbtTSUi9fGe1skvlvNByqOydewtclrumlyXTrm2A=="
+  "version": "0.9.12",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.12/PDFade_Windows_x64-setup.exe",
+  "sha256": "550050c70e940f27a2442375b7ecae5db2ab02c26559f0130109157f9d8a08cd",
+  "notes": "PDFade v0.9.12 \u2014 13/13 QA Verified Release (Windows x64 NSIS Installer & Portable Zip).",
+  "published_at": "2026-12-28T03:47:46Z",
+  "signature_b64": "MEUCIQCb5GJCkyI9HLFDyFks7DKK6YtOLlcJaQS7X103w4n73QIgdXF87iuraHM8hOpVY/Gl1xEAmHgJnSy0HjZUCV1xI6U="
 }

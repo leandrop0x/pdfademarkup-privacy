@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.12-ui.2",
+  "ui_version": "0.9.12-ui.3",
   "native_abi": "pdfade-abi-v1",
   "min_native_version": "0.9.12",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.2/PDFade_UI_OTA_0.9.12-ui.2.tar.gz",
-  "sha256": "84dbdfcf568dac7aec00e6abb64f6dc918290adcc42a197293ba65aac787f48b",
-  "entry_js": "assets/index-Y4R1nzbZ.js",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.3/PDFade_UI_OTA_0.9.12-ui.3.tar.gz",
+  "sha256": "2fbf14d04e81d6d729ab341b4dc37f9fb1103fd352612974af5508a874436d5a",
+  "entry_js": "assets/index-DaW_UiMf.js",
   "entry_css": null,
-  "notes": "Cleaned up Settings Cloud Sync: removed stray desktop Dropbox/OneDrive buttons so only Google Drive, Apple iCloud Drive, and explicit Local Backup Folder appear.",
+  "notes": "Pro monochrome Bluebeam-grade studio redesign: upper-right Home Sync button, safe-area OTA fix, 2-top + 2-bottom Phone editor with hovering tool options, unified Page & Active Layer dropdowns, and full-density icon-first Tablet editor.",
   "disabled": false,
-  "published_at": "2026-12-28T10:20:57Z",
-  "signature_b64": "MEUCIQCx8BQ8mHJSTTmR66X1lMSJFerT6IFsTWnLWjRAcBQl5QIgPFF2fxjUWb1FzDP8ZIzkkujSgoCkWPGXD8dpgCK9RfU="
+  "published_at": "2026-12-28T21:05:51Z",
+  "signature_b64": "MEUCIQCLSA+lYm7U+JcEN9KcnBUBJUOkjpt/gDz8sb30TvE+iwIgL+W4sTg3SFsU0SWAaq1DtBnd0oNe//+5j4Hrm2qj4cs="
 }

@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.12-ui.1",
+  "ui_version": "0.9.12-ui.2",
   "native_abi": "pdfade-abi-v1",
   "min_native_version": "0.9.12",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.1/PDFade_UI_OTA_0.9.12-ui.1.tar.gz",
-  "sha256": "941619635f5d062680a998da38afb8ca7381f8380fa9821e5c021cde118cab5f",
-  "entry_js": "assets/index-B2z9QlwE.js",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.2/PDFade_UI_OTA_0.9.12-ui.2.tar.gz",
+  "sha256": "84dbdfcf568dac7aec00e6abb64f6dc918290adcc42a197293ba65aac787f48b",
+  "entry_js": "assets/index-Y4R1nzbZ.js",
   "entry_css": null,
-  "notes": "Added EULA & offline Policy Reader screens (PlaceWright Google Site links) and updated Visual Auto-Count wording.",
+  "notes": "Cleaned up Settings Cloud Sync: removed stray desktop Dropbox/OneDrive buttons so only Google Drive, Apple iCloud Drive, and explicit Local Backup Folder appear.",
   "disabled": false,
-  "published_at": "2026-12-28T06:41:23Z",
-  "signature_b64": "MEUCIBElWiOnRSoEmR2XbBWeWloJNodjndJD1p6SZZxIDqN6AiEA32ERIN86gwxqsx/SKt1TPla8QjpjZctpMXN1IL7szTM="
+  "published_at": "2026-12-28T10:20:57Z",
+  "signature_b64": "MEUCIQCx8BQ8mHJSTTmR66X1lMSJFerT6IFsTWnLWjRAcBQl5QIgPFF2fxjUWb1FzDP8ZIzkkujSgoCkWPGXD8dpgCK9RfU="
 }

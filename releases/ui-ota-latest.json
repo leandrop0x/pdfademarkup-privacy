@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.11-ui.1",
+  "ui_version": "0.9.12-ui.1",
   "native_abi": "pdfade-abi-v1",
-  "min_native_version": "0.9.11",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.11-ui.1/PDFade_UI_OTA_0.9.11-ui.1.tar.gz",
-  "sha256": "f21fbc788076793c312be6a10fb1b7542d135450f98e8d802a7de92a4cebb8c3",
-  "entry_js": "assets/index-BSp38ZuY.js",
+  "min_native_version": "0.9.12",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.1/PDFade_UI_OTA_0.9.12-ui.1.tar.gz",
+  "sha256": "941619635f5d062680a998da38afb8ca7381f8380fa9821e5c021cde118cab5f",
+  "entry_js": "assets/index-B2z9QlwE.js",
   "entry_css": null,
-  "notes": "Home header version badge + tidied iPhone narrow-screen Home & Drawing Canvas HUD alignment (moved Fit/Rotate pill to bottom-left, centered Layers/Pages/Rev bar, fixed bottom tool pill clipping).",
+  "notes": "Added EULA & offline Policy Reader screens (PlaceWright Google Site links) and updated Visual Auto-Count wording.",
   "disabled": false,
-  "published_at": "2026-12-28T00:15:07Z",
-  "signature_b64": "MEQCIA838DVtjUUJu0kJt9SrZfAqIPJBJ2gzE5yzYxvoa0+UAiAZpuPQaLN4+4Vzh0+SlG6EGYHEvkLa0u+Hmu46A+VzeA=="
+  "published_at": "2026-12-28T06:41:23Z",
+  "signature_b64": "MEUCIBElWiOnRSoEmR2XbBWeWloJNodjndJD1p6SZZxIDqN6AiEA32ERIN86gwxqsx/SKt1TPla8QjpjZctpMXN1IL7szTM="
 }

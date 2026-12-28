@@ -1,8 +1,8 @@
 {
-  "version": "0.9.11",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.11/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "990c7d992c982bb2c74e54c9c5aff938992b13a0cd21266d8b0093924ce03b88",
-  "notes": "PDFade v0.9.11 \u2014 Fixes all 13 QA defects: lossless flattened-PDF reopen (P0-01), OCG layer preservation on duplicate & purge on flatten, active-layer measurements, selection retention on flip, crisp circular quantity count pins, lossless JPEG site photos, untouched sample library guard, persisted sheet fades, and HUD/toast polish.",
-  "published_at": "2026-12-27T21:31:00Z",
-  "signature_b64": "MEQCIDOpdVzUACYd6AUSUnQTiE6bWpPyG3h1oIlvlTrRcmDYAiB2Uct4HNHTcFt1ypAgh0Mgr+EUadiuv+Gu2djdw3PU1w=="
+  "version": "0.9.12",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.12/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "ab3d900ef68c3c22dbd892cb14862cf4074265efc4e2781ae058420cc93bc08d",
+  "notes": "PDFade v0.9.12 \u2014 13/13 QA Verified Launch Release: strips inherited interchange/hidden layer metadata from Flattened Client Copies (P1-07), symlink-safe bundled samples, always-visible Home header version badge, and tidied iPhone narrow-screen Home & Drawing Canvas HUD.",
+  "published_at": "2026-12-28T01:18:42Z",
+  "signature_b64": "MEQCIEegVLz8SFy2+81jMAkIUWMyerkQBr5gmV7Tices9SnqAiBbqqHVTYCMGjcu18h8cNHZVpYPPb2al3oWbLVr5DXsFA=="
 }

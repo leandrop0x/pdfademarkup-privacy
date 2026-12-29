@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.12-ui.3",
+  "ui_version": "0.9.12-ui.4",
   "native_abi": "pdfade-abi-v1",
   "min_native_version": "0.9.12",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.3/PDFade_UI_OTA_0.9.12-ui.3.tar.gz",
-  "sha256": "2fbf14d04e81d6d729ab341b4dc37f9fb1103fd352612974af5508a874436d5a",
-  "entry_js": "assets/index-DaW_UiMf.js",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.4/PDFade_UI_OTA_0.9.12-ui.4.tar.gz",
+  "sha256": "8b133728128a5730e2453d86510648cba89c614ab1fa3c6d3563b30b882c700d",
+  "entry_js": "assets/index-MpJJ8te8.js",
   "entry_css": null,
-  "notes": "Pro monochrome Bluebeam-grade studio redesign: upper-right Home Sync button, safe-area OTA fix, 2-top + 2-bottom Phone editor with hovering tool options, unified Page & Active Layer dropdowns, and full-density icon-first Tablet editor.",
+  "notes": "3 saveable custom ink preset slots + active color indicator, unified Scale button typography, labeled Review & Tracking drawer with workflow cues, monochrome empty-state CTA",
   "disabled": false,
-  "published_at": "2026-12-28T21:05:51Z",
-  "signature_b64": "MEUCIQCLSA+lYm7U+JcEN9KcnBUBJUOkjpt/gDz8sb30TvE+iwIgL+W4sTg3SFsU0SWAaq1DtBnd0oNe//+5j4Hrm2qj4cs="
+  "published_at": "2026-12-29T01:19:15Z",
+  "signature_b64": "MEYCIQCMOwYlJbeKqc2IRf8YYvyygNKXIIQ01vWYlmr23EDrrwIhAMYosbQy1S/2HO490LYHx1IIAEdZZjJ+icQG8+9hmWu8"
 }

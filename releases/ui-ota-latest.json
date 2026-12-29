@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.12-ui.4",
+  "ui_version": "0.9.12-ui.5",
   "native_abi": "pdfade-abi-v1",
   "min_native_version": "0.9.12",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.4/PDFade_UI_OTA_0.9.12-ui.4.tar.gz",
-  "sha256": "8b133728128a5730e2453d86510648cba89c614ab1fa3c6d3563b30b882c700d",
-  "entry_js": "assets/index-MpJJ8te8.js",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.5/PDFade_UI_OTA_0.9.12-ui.5.tar.gz",
+  "sha256": "e0687c87903dfa02b1781bde8356c8b36fac5051c869bbcd0688b66f405468c8",
+  "entry_js": "assets/index-C1v6rCqa.js",
   "entry_css": null,
-  "notes": "3 saveable custom ink preset slots + active color indicator, unified Scale button typography, labeled Review & Tracking drawer with workflow cues, monochrome empty-state CTA",
+  "notes": "Library-first startup (no auto-reopen), Workbench UI OTA check, 3 custom ink presets, Scale font & Review drawer",
   "disabled": false,
-  "published_at": "2026-12-29T01:19:15Z",
-  "signature_b64": "MEYCIQCMOwYlJbeKqc2IRf8YYvyygNKXIIQ01vWYlmr23EDrrwIhAMYosbQy1S/2HO490LYHx1IIAEdZZjJ+icQG8+9hmWu8"
+  "published_at": "2026-12-29T01:42:51Z",
+  "signature_b64": "MEUCIQC0GDijDJOBXvkaH2a4Ab+VDT7HeeES9jWEiCP1RZ13ygIgG46+LQXsPva0R1TchrLZIMRwE+l8Ygs7aSBUVw1VlkQ="
 }

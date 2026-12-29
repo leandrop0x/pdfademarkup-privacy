@@ -1,8 +1,8 @@
 {
-  "version": "0.9.12",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.12/PDFade_Windows_x64-setup.exe",
-  "sha256": "550050c70e940f27a2442375b7ecae5db2ab02c26559f0130109157f9d8a08cd",
-  "notes": "PDFade v0.9.12 \u2014 13/13 QA Verified Release (Windows x64 NSIS Installer & Portable Zip).",
-  "published_at": "2026-12-28T03:47:46Z",
-  "signature_b64": "MEUCIQCb5GJCkyI9HLFDyFks7DKK6YtOLlcJaQS7X103w4n73QIgdXF87iuraHM8hOpVY/Gl1xEAmHgJnSy0HjZUCV1xI6U="
+  "version": "0.9.13",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.13/PDFade_Windows_x64-setup.exe",
+  "sha256": "bd5c2bba621c9123ca35fddb11f7a85b159a0ce711bf8092e30cd3a883dd0968",
+  "notes": "PDFade v0.9.13 (Windows x64) \u2014 Genuine permanent PDF redaction in Flattened Client Copy, atomic Object Eraser with single Undo/Redo, mixed-unit measurement persistence, isolated sample library handling, and Windows OTA & stability fixes.",
+  "published_at": "2026-12-29T13:35:22Z",
+  "signature_b64": "MEUCID2Xyno4sIA5/jhaUomyoPegSJdBlltmOpS8mJ0Fz7R0AiEAmyFlsKEjI8+jZ9LCCfPjVKXiW4xLxc5h1/OJkIh6L00="
 }

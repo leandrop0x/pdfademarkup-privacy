@@ -1,8 +1,8 @@
 {
-  "version": "0.9.13",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.13/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "9cb8f4091018d05efd761eb4e05143dc94e7138cbdc4935c039a883af285647e",
-  "notes": "PDFade v0.9.13 \u2014 QA-verified release: genuine permanent PDF redaction in Flattened Client Copy, atomic Object Eraser with single Undo/Redo, mixed-unit measurement persistence, locked layer & hidden custom layer privacy fixes, Library-first startup with clean macOS background activation, and Android/iOS mobile refinements.",
-  "published_at": "2026-12-29T11:24:02Z",
-  "signature_b64": "MEQCIETWXp3LgWMVZIo6YyLlKx4cQSVlyQcM8ExlyrUl7EXbAiAlEUTs7m43xSB31H4C9BjPEvFG9qcMFfLhrMUvRi0ptw=="
+  "version": "0.9.15",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.15/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "ef358f17c7d74985a95a2ec59b8277a519556a28bbbf7dc0fc509737a5d7ec6d",
+  "notes": "PDFade v0.9.15: Unified Design & Markup drafting table, 4 architectural typefaces, adaptive Smart Pen, Quantity Takeoff & DXF AC1015 export, and full Pre-Launch Malasakit polish across Dark & Day Light modes.",
+  "published_at": "2026-12-30T15:22:34Z",
+  "signature_b64": "MEQCIGWxb8HKdrngmYe+SIsVsHzZOyk+IbNpCAEEZJtXGL9fAiBLCxF9rOg1Qb7ftNfhsYV3hTBYRGjZ88UscTtNvS8l8A=="
 }

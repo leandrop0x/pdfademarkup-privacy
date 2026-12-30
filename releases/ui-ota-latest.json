@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.12-ui.5",
+  "ui_version": "0.9.13-ui.1",
   "native_abi": "pdfade-abi-v1",
-  "min_native_version": "0.9.12",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.12-ui.5/PDFade_UI_OTA_0.9.12-ui.5.tar.gz",
-  "sha256": "e0687c87903dfa02b1781bde8356c8b36fac5051c869bbcd0688b66f405468c8",
-  "entry_js": "assets/index-C1v6rCqa.js",
+  "min_native_version": "0.9.13",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.13-ui.1/PDFade_UI_OTA_0.9.13-ui.1.tar.gz",
+  "sha256": "8d6fd7b9554dad806ee5400787c879e9be3c6bbd5d73c3c86d9d2377f4714997",
+  "entry_js": "assets/index-xGBOk2f5.js",
   "entry_css": null,
-  "notes": "Library-first startup (no auto-reopen), Workbench UI OTA check, 3 custom ink presets, Scale font & Review drawer",
+  "notes": "Bulk Library file management: Select All, Move to Folder, Copy/Duplicate, Star/Unstar, Combine, and safe 2-step Mass Delete.",
   "disabled": false,
-  "published_at": "2026-12-29T01:42:51Z",
-  "signature_b64": "MEUCIQC0GDijDJOBXvkaH2a4Ab+VDT7HeeES9jWEiCP1RZ13ygIgG46+LQXsPva0R1TchrLZIMRwE+l8Ygs7aSBUVw1VlkQ="
+  "published_at": "2026-12-30T01:14:35Z",
+  "signature_b64": "MEYCIQDDCZhVmnJU0tLnW8vVMbmqEDL7r1AztP/rxYm43+Q1bQIhAMWaNvO8GinwwHzwPeVtD2Dzo6Q9i5vku0TBPRpc7RUg"
 }

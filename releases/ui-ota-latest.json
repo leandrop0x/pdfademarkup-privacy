@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.16",
+  "ui_version": "0.9.17",
   "native_abi": "pdfade-abi-v1",
-  "min_native_version": "0.9.16",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.16/PDFade_UI_OTA_0.9.16.tar.gz",
-  "sha256": "a372e8d521779b73b0fbbfc0c526a6abd0b3140b862bb8aa10cf566cb608da07",
-  "entry_js": "assets/index-D8zsBrFJ.js",
+  "min_native_version": "0.9.17",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.17/PDFade_UI_OTA_0.9.17.tar.gz",
+  "sha256": "817ea2ad3a117dd6c87ff7dcdedfe20b8a5f64aeefc50c8f30a2c5b48ca689bf",
+  "entry_js": "assets/index-BmDhpvN4.js",
   "entry_css": null,
-  "notes": "PDFade v0.9.16: Smart Polygon live corner grips & borderless center area labels, PlaceWright Smart Pen & Vision alignment (2\u00b0 snap, screen-pt thresholds, 20% closure), 1-step atomic My ink Undo/Redo, exact legacy layer rules, Editable PDF privacy toggle, and unified switch styling.",
+  "notes": "PDFade v0.9.17: Lossless PlaceWright field & underlay preservation while gate is closed, page-tracked pins/grids/lots/underlays across page edits & baking, and explicit unapplied-redaction share warning.",
   "disabled": false,
-  "published_at": "2026-12-31T04:31:09Z",
-  "signature_b64": "MEYCIQCb42dFuw5D7BBiY1Yw6NgPjXPLwAH5dJijm3Us8ERMqwIhALcUI2WMoSwLJ8k7/1oEKi6VakFIi+t2v7OGgAc1LaYx"
+  "published_at": "2026-12-31T09:02:35Z",
+  "signature_b64": "MEYCIQDx85Bl6KYe0ywHkw47FZ6p7u9ay6HmrUaNLNSY9+koqAIhAJLRovSkGxI6kGwIyJRXBZ+gKDnsh9I8z+PxfP059geO"
 }

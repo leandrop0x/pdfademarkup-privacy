@@ -1,8 +1,8 @@
 {
   "version": "0.9.15",
   "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.15/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "c01821f90069c8d1765fa2d3c41a464a0a9a2e803309653799ec31cadaec2d3b",
-  "notes": "PDFade v0.9.15 (UI 0.9.15-ui.4): Smart Pen closed-shape & 2-pt straight-line snap, offline Apple Vision OCR page framing for short architectural tags, clean 4-vertex DXF rectangles, capture-phase Escape dismissal, Lot Boundary & Eraser ring polish.",
-  "published_at": "2026-12-31T01:08:03Z",
-  "signature_b64": "MEYCIQCLrzE8Nlwlk2ZTkhLPCIXm92klXflepWVQnsWRZlfs9wIhAOxU0vWDVBx9ZiRG/InIDAQ3Iie7fmXzQl7M0+e7Whk2"
+  "sha256": "c3bf96def066309029d49d7b17f02a25f18c9ef6f5c0f4e3eb4b2a8ee96a5b6a",
+  "notes": "PDFade v0.9.15 (UI 0.9.15-ui.5): PlaceWright 3-ring Petal Menu, Smart Pen auto-text OCR, borderless text & callouts, pull-out editable dimensions, irregular polyline/polygon tools, arc Done fix, Design-mode isolation, Layers leftmost, larger thumbnails.",
+  "published_at": "2026-12-31T02:23:58Z",
+  "signature_b64": "MEUCIGVf4PsCxddmm4DKJfDlHfy1Y7r+D3Q/aZ1En7hfvBQIAiEAmhNl8gb4iGjV2uWFL3x7iZRmdjAgNYIrTYzQXXpxzZM="
 }

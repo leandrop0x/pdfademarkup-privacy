@@ -1,8 +1,8 @@
 {
-  "version": "0.9.15",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.15/PDFade_Windows_x64-setup.exe",
-  "sha256": "43cef6fa25285a7bb38c4a3439ce8976675deda90a22cfd167538d2b4f2db9c9",
-  "notes": "PDFade v0.9.15: Drafting Table Design/Markup studio, Quantity Takeoff, DXF AC1015 export, adaptive Smart Pen, bulk Library management, and Pre-Launch polish across Dark & Day Light modes.",
-  "published_at": "2026-12-30T17:34:37Z",
-  "signature_b64": "MEUCIQCebY8F9Rj31jf+xizYGJRDpNUx8W+E7AaJL9FAF+w/8gIgTCJIxleX0hbeVdFhM2KVdA+zuiSDLoZuxXHQx5FN8fg="
+  "version": "0.9.16",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.16/PDFade_Windows_x64-setup.exe",
+  "sha256": "df60f62d47c67d9a59090f18c6d5b3f0664541cb1cb71a72710dfd91608204bc",
+  "notes": "PDFade v0.9.16: Smart Polygon live corner grips & borderless center area labels, PlaceWright Smart Pen alignment (2\u00b0 snap, screen-pt thresholds, 20% closure), atomic 1-step My ink Undo/Redo, exact legacy layer rules, Editable PDF privacy toggle, and unified switch styling.",
+  "published_at": "2026-12-31T09:07:03Z",
+  "signature_b64": "MEYCIQC4cVKWAMZaADXT3NLP9VovddKwsM9fhqgUQ+WYzn0v5wIhAKiBTDbwTR3uzhiBtxkd1aVIx+4IpL9Zm/CBGl2vmhyK"
 }

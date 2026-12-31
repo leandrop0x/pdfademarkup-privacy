@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.15-ui.5",
+  "ui_version": "0.9.16",
   "native_abi": "pdfade-abi-v1",
-  "min_native_version": "0.9.15",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.15-ui.5/PDFade_UI_OTA_0.9.15-ui.5.tar.gz",
-  "sha256": "bbdf08b901ddb5eff41379b33ed41144afd3bcf734535d8cd428f7a5257c8457",
-  "entry_js": "assets/index-Bf388a5H.js",
+  "min_native_version": "0.9.16",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.16/PDFade_UI_OTA_0.9.16.tar.gz",
+  "sha256": "a372e8d521779b73b0fbbfc0c526a6abd0b3140b862bb8aa10cf566cb608da07",
+  "entry_js": "assets/index-D8zsBrFJ.js",
   "entry_css": null,
-  "notes": "PDFade v0.9.15-ui.5: PlaceWright 3-ring Petal Menu & Apple Pencil Pro Squeeze, Smart Pen auto-text OCR, borderless text & callouts, pull-out editable dimensions, irregular polyline/polygon tools, arc Done fix, Design-mode isolation, Layers leftmost, larger thumbnails.",
+  "notes": "PDFade v0.9.16: Smart Polygon live corner grips & borderless center area labels, PlaceWright Smart Pen & Vision alignment (2\u00b0 snap, screen-pt thresholds, 20% closure), 1-step atomic My ink Undo/Redo, exact legacy layer rules, Editable PDF privacy toggle, and unified switch styling.",
   "disabled": false,
-  "published_at": "2026-12-31T01:44:36Z",
-  "signature_b64": "MEUCIQCXhiTU87uvA+S+ySaS0QsImr5VxNvMtxSrfB3r4AT1kgIgPQXy8GbCa+kTSG8UWpzbi90wL1rabFeWXFscjl//FBo="
+  "published_at": "2026-12-31T04:31:09Z",
+  "signature_b64": "MEYCIQCb42dFuw5D7BBiY1Yw6NgPjXPLwAH5dJijm3Us8ERMqwIhALcUI2WMoSwLJ8k7/1oEKi6VakFIi+t2v7OGgAc1LaYx"
 }

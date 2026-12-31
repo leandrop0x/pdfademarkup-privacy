@@ -1,8 +1,8 @@
 {
   "version": "0.9.15",
   "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.15/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "ef358f17c7d74985a95a2ec59b8277a519556a28bbbf7dc0fc509737a5d7ec6d",
-  "notes": "PDFade v0.9.15: Unified Design & Markup drafting table, 4 architectural typefaces, adaptive Smart Pen, Quantity Takeoff & DXF AC1015 export, and full Pre-Launch Malasakit polish across Dark & Day Light modes.",
-  "published_at": "2026-12-30T15:22:34Z",
-  "signature_b64": "MEQCIGWxb8HKdrngmYe+SIsVsHzZOyk+IbNpCAEEZJtXGL9fAiBLCxF9rOg1Qb7ftNfhsYV3hTBYRGjZ88UscTtNvS8l8A=="
+  "sha256": "c01821f90069c8d1765fa2d3c41a464a0a9a2e803309653799ec31cadaec2d3b",
+  "notes": "PDFade v0.9.15 (UI 0.9.15-ui.4): Smart Pen closed-shape & 2-pt straight-line snap, offline Apple Vision OCR page framing for short architectural tags, clean 4-vertex DXF rectangles, capture-phase Escape dismissal, Lot Boundary & Eraser ring polish.",
+  "published_at": "2026-12-31T01:08:03Z",
+  "signature_b64": "MEYCIQCLrzE8Nlwlk2ZTkhLPCIXm92klXflepWVQnsWRZlfs9wIhAOxU0vWDVBx9ZiRG/InIDAQ3Iie7fmXzQl7M0+e7Whk2"
 }

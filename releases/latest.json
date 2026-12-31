@@ -1,8 +1,8 @@
 {
-  "version": "0.9.15",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.15/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "c3bf96def066309029d49d7b17f02a25f18c9ef6f5c0f4e3eb4b2a8ee96a5b6a",
-  "notes": "PDFade v0.9.15 (UI 0.9.15-ui.5): PlaceWright 3-ring Petal Menu, Smart Pen auto-text OCR, borderless text & callouts, pull-out editable dimensions, irregular polyline/polygon tools, arc Done fix, Design-mode isolation, Layers leftmost, larger thumbnails.",
-  "published_at": "2026-12-31T02:23:58Z",
-  "signature_b64": "MEUCIGVf4PsCxddmm4DKJfDlHfy1Y7r+D3Q/aZ1En7hfvBQIAiEAmhNl8gb4iGjV2uWFL3x7iZRmdjAgNYIrTYzQXXpxzZM="
+  "version": "0.9.16",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.16/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "711b45487f11dc389a3881cbc3655ee53c37f2331eee0aef610162eb55bc6d24",
+  "notes": "PDFade v0.9.16: Smart Polygon live corner grips & borderless center area labels, PlaceWright Smart Pen & Vision alignment (2\u00b0 snap, screen-pt thresholds, 20% closure, Filipino room names), 1-step atomic My ink Undo/Redo, exact legacy layer rules, Editable PDF privacy toggle, and unified switch styling.",
+  "published_at": "2026-12-31T03:58:47Z",
+  "signature_b64": "MEQCIBBj/Nz4TVYbaxkmGH79jbGYal9TIUWDL4KSFPnhZagBAiA8LTnPja8luQbdTz93AwcPayOOuiAA/EOesRF8x3DbUg=="
 }

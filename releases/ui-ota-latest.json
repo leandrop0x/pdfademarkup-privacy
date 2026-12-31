@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.13-ui.1",
+  "ui_version": "0.9.15-ui.4",
   "native_abi": "pdfade-abi-v1",
-  "min_native_version": "0.9.13",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.13-ui.1/PDFade_UI_OTA_0.9.13-ui.1.tar.gz",
-  "sha256": "8d6fd7b9554dad806ee5400787c879e9be3c6bbd5d73c3c86d9d2377f4714997",
-  "entry_js": "assets/index-xGBOk2f5.js",
+  "min_native_version": "0.9.15",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.15-ui.4/PDFade_UI_OTA_0.9.15-ui.4.tar.gz",
+  "sha256": "325bd602cc0afc17e600e2630af346a1d2fbc8b940469474b10985c6a12e6601",
+  "entry_js": "assets/index-DF5qOLrh.js",
   "entry_css": null,
-  "notes": "Bulk Library file management: Select All, Move to Folder, Copy/Duplicate, Star/Unstar, Combine, and safe 2-step Mass Delete.",
+  "notes": "Smart Pen closed-shape & 2-pt line snap, improved offline Handwriting OCR, clean 4-vertex DXF rectangles, capture-phase Escape dismissal, Lot Boundary & Eraser ring polish.",
   "disabled": false,
-  "published_at": "2026-12-30T01:14:35Z",
-  "signature_b64": "MEYCIQDDCZhVmnJU0tLnW8vVMbmqEDL7r1AztP/rxYm43+Q1bQIhAMWaNvO8GinwwHzwPeVtD2Dzo6Q9i5vku0TBPRpc7RUg"
+  "published_at": "2026-12-31T00:46:29Z",
+  "signature_b64": "MEUCIFILXEbBEHsxszUsiSnPz1G0Cigdc2dFJXGVBBj7bhSRAiEAl2sPsaMaWTLaxy/Brp0HRWff+iB/qJ8wgfdnV8foF6k="
 }

@@ -1,13 +1,13 @@
 {
-  "ui_version": "0.9.15-ui.4",
+  "ui_version": "0.9.15-ui.5",
   "native_abi": "pdfade-abi-v1",
   "min_native_version": "0.9.15",
-  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.15-ui.4/PDFade_UI_OTA_0.9.15-ui.4.tar.gz",
-  "sha256": "325bd602cc0afc17e600e2630af346a1d2fbc8b940469474b10985c6a12e6601",
-  "entry_js": "assets/index-DF5qOLrh.js",
+  "bundle_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/ui-ota-0.9.15-ui.5/PDFade_UI_OTA_0.9.15-ui.5.tar.gz",
+  "sha256": "bbdf08b901ddb5eff41379b33ed41144afd3bcf734535d8cd428f7a5257c8457",
+  "entry_js": "assets/index-Bf388a5H.js",
   "entry_css": null,
-  "notes": "Smart Pen closed-shape & 2-pt line snap, improved offline Handwriting OCR, clean 4-vertex DXF rectangles, capture-phase Escape dismissal, Lot Boundary & Eraser ring polish.",
+  "notes": "PDFade v0.9.15-ui.5: PlaceWright 3-ring Petal Menu & Apple Pencil Pro Squeeze, Smart Pen auto-text OCR, borderless text & callouts, pull-out editable dimensions, irregular polyline/polygon tools, arc Done fix, Design-mode isolation, Layers leftmost, larger thumbnails.",
   "disabled": false,
-  "published_at": "2026-12-31T00:46:29Z",
-  "signature_b64": "MEUCIFILXEbBEHsxszUsiSnPz1G0Cigdc2dFJXGVBBj7bhSRAiEAl2sPsaMaWTLaxy/Brp0HRWff+iB/qJ8wgfdnV8foF6k="
+  "published_at": "2026-12-31T01:44:36Z",
+  "signature_b64": "MEUCIQCXhiTU87uvA+S+ySaS0QsImr5VxNvMtxSrfB3r4AT1kgIgPQXy8GbCa+kTSG8UWpzbi90wL1rabFeWXFscjl//FBo="
 }

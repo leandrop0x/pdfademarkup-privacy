@@ -1,8 +1,8 @@
 {
-  "version": "0.9.16",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.16/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "711b45487f11dc389a3881cbc3655ee53c37f2331eee0aef610162eb55bc6d24",
-  "notes": "PDFade v0.9.16: Smart Polygon live corner grips & borderless center area labels, PlaceWright Smart Pen & Vision alignment (2\u00b0 snap, screen-pt thresholds, 20% closure, Filipino room names), 1-step atomic My ink Undo/Redo, exact legacy layer rules, Editable PDF privacy toggle, and unified switch styling.",
-  "published_at": "2026-12-31T03:58:47Z",
-  "signature_b64": "MEQCIBBj/Nz4TVYbaxkmGH79jbGYal9TIUWDL4KSFPnhZagBAiA8LTnPja8luQbdTz93AwcPayOOuiAA/EOesRF8x3DbUg=="
+  "version": "0.9.17",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.17/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "0d6ab308c12b4093e0a3ca6b335352f500680005458daa6f9b13693868f95eb0",
+  "notes": "PDFade v0.9.17: Lossless preservation of all PlaceWright interchange fields & underlays while Section 4 gate is closed, page-tracked pins/grids/lots/underlays across delete/move/duplicate/insert/merge & baking, and explicit unapplied-redaction share warning.",
+  "published_at": "2026-12-31T08:55:17Z",
+  "signature_b64": "MEUCIDVVSYyLXfhx9gYTszNcpzfyU6oykTKWhb7L6EBXxl/0AiEArVwO7BTbHTorg/vdLVkdKvbuvwjI7LWfCc0Pdm1AR9o="
 }

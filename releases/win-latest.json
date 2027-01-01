@@ -1,8 +1,8 @@
 {
-  "version": "0.9.17",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.17/PDFade_Windows_x64-setup.exe",
-  "sha256": "9fca77cb7c6b981a001312f1cf4f362f1ba70fc11cbc543925d5fa5292a43fa1",
-  "notes": "PDFade v0.9.17: Lossless PlaceWright field & underlay preservation while gate is closed, page-tracked pins/grids/lots/underlays across page edits & baking, Smart Polygon live grips, atomic 1-step My ink Undo/Redo, and explicit unapplied-redaction share warning.",
-  "published_at": "2026-12-31T14:43:43Z",
-  "signature_b64": "MEUCIBZs0jpkufFYbx1yhBPGEn+Fsn7LnY98qGHgwxBFbaC2AiEAyWAzpqYaQK9qcQrfuWJqa2SXOvwPlFNVorBMENHVu4c="
+  "version": "0.9.18",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.18/PDFade_Windows_x64-setup.exe",
+  "sha256": "adf32c7deec467978d2c157227029e02aa766b5dbe2a8d03e0cf5a40ef357301",
+  "notes": "PDFade by PlaceWright v0.9.18: Surgical step-ID page Undo/Redo, stable layer IDs across reorder, live-only merge /NM collision handling and stale record cleanup, Smart Polygon and Count mark preservation across flip/rotate/copy, and sheet-bound Page 1 layers.",
+  "published_at": "2027-01-01T08:31:45Z",
+  "signature_b64": "MEUCIQD5rkecPHLNaZ1UFpHzgsNGdQxVcLWwteGRz9Hd6UauLAIgGtJSLNtlhJmAUU9f4pfv/6cYk6YKLWw1Ij1SEkfwyYk="
 }

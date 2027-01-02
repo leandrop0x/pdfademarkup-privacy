@@ -1,8 +1,8 @@
 {
-  "version": "0.9.18",
-  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.18/PDFade_macOS_AppleSilicon.dmg",
-  "sha256": "cebdb07df8451a74c8d8bb43a16faeee1aff0f47d46cf4df23ca29dc8238fbc5",
-  "notes": "PDFade by PlaceWright v0.9.18: Surgical Undo/Redo across page operations, lossless merge and combine with collision-safe sheet and mark IDs, Smart Polygon and Count mark preservation across flip/rotate/copy, stable layer IDs across reorder, and PlaceWright round-trip hardening.",
-  "published_at": "2027-01-01T07:09:53Z",
-  "signature_b64": "MEQCIA8qetNaOk7J+HSpmqk4FUhMNC+UzHiHTAl8vl5PesBKAiAOXETgrc6CZgNeDTZYscr4j2ihmMV863VmO8OkGn9MpQ=="
+  "version": "0.9.19",
+  "download_url": "https://github.com/leandrop0x/pdfade-downloads/releases/download/v0.9.19/PDFade_macOS_AppleSilicon.dmg",
+  "sha256": "a38c4b15aaec844d6b406d2f93b6744df6d74117ca6af9433cdb9614c3762a23",
+  "notes": "PDFade v0.9.19: Full PlaceWright Section 4 interchange enabled (smart polygons, layers, underlays, grids, lot plots), Annotation Groups with 5 visibility kind switches, printed-sheet line widths down to 0.05 mm, freehand pen grid-snap fix, and new visual Export dialog with optional hidden-mark exclusion.",
+  "published_at": "2027-01-02T06:56:14Z",
+  "signature_b64": "MEUCIQD2JdSlDDB5itXGdv311yicEsYGDPBF7xDKsdU8w9+q0wIgL/q/vrDBojKJsY7Kc3YyZkPYSn3AZhUhqZP6RDKhyx0="
 }
